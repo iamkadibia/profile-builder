@@ -1,12 +1,9 @@
 Profile Builder Submission
 
-Name
-Henry Agodi
+Name: Henry Agodi
 
-Track
-React
+Track: React
 
-How to run 
-Open `profile.html` in a browser.
+How to run: Open `profile.html` in a browser.
 
-Screenhot of output
+Screenshots of console output are included in this repository.
